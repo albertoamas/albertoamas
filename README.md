@@ -1,8 +1,8 @@
 ## Hola, soy Alberto Amas
 
-DevOps e infraestructura junior en Tarija, Bolivia.
+Infraestructura y soporte TI en Tarija, Bolivia.
 
-Despliego, monitoreo y mantengo sistemas que negocios reales usan cada día. Trabajo junto al cliente para entender su operación, dirijo agentes de IA durante el desarrollo, valido cada entrega con pruebas automatizadas y administro la infraestructura.
+Despliego, monitoreo y mantengo sistemas que negocios reales usan cada día; también ensamblo, reparo y doy mantenimiento a equipos. Trabajo junto al cliente para entender su operación, dirijo agentes de IA durante el desarrollo, valido cada entrega con pruebas automatizadas y administro la infraestructura.
 
 ### En producción
 
