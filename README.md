@@ -1,13 +1,13 @@
 ## Hola, soy Alberto Amas
 
-Infraestructura y soporte TI en Tarija, Bolivia.
+Infraestructura y soporte TI en Tarija, Bolivia, con proyección hacia la ciberseguridad.
 
-Despliego, monitoreo y mantengo sistemas que negocios reales usan cada día; también ensamblo, reparo y doy mantenimiento a equipos. Trabajo junto al cliente para entender su operación, dirijo agentes de IA durante el desarrollo, valido cada entrega con pruebas automatizadas y administro la infraestructura.
+Doy mantenimiento técnico a equipos bancarios, ensamblo y reparo computadoras y doy soporte a usuarios. También llevé sistemas a producción para negocios de Tarija: defino lo que necesita el cliente, dirijo agentes de IA durante el desarrollo, valido cada entrega con pruebas y me encargo del despliegue con apoyo de IA.
 
 ### En producción
 
-- [YankoPOS](https://yankopos.com/): plataforma SaaS de punto de venta para restaurantes, con varios negocios en suscripción mensual. [Repositorio](https://github.com/albertoamas/Restaurant)
-- [TocTar Detailing](https://toctardetailing.com/): sitio web y sistema de gestión para un taller automotriz. [Repositorio](https://github.com/albertoamas/toctar)
+- [YankoPOS](https://yankopos.com/): plataforma SaaS de punto de venta para restaurantes, con entre 2 y 5 negocios en suscripción mensual. [Repositorio](https://github.com/albertoamas/Restaurant)
+- [TocTar Detailing](https://toctardetailing.com/): sitio web y sistema de gestión para un taller automotriz, entregado y aceptado por el cliente. [Repositorio](https://github.com/albertoamas/toctar)
 
 ### En desarrollo
 
@@ -16,13 +16,10 @@ Despliego, monitoreo y mantengo sistemas que negocios reales usan cada día; tam
 ### Con qué trabajo
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,linux,cloudflare,githubactions,prometheus,grafana,postgres,git&perline=8" alt="Docker, Linux, Cloudflare, GitHub Actions, Prometheus, Grafana, PostgreSQL, Git" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,vue,flask,vercel,supabase&perline=8" alt="React, Next.js, NestJS, Vue, Flask, Vercel, Supabase" />
+  <img src="https://skillicons.dev/icons?i=windows,linux,docker,cloudflare,githubactions,prometheus,grafana,git&perline=8" alt="Windows, Linux, Docker, Cloudflare, GitHub Actions, Prometheus, Grafana, Git" />
 </p>
 
-También Hetzner, Coolify, Railway, Render, Neon, Claude Code y Codex.
+También Hetzner, Coolify, Vercel, Render, Neon, Claude Code y Codex.
 
 ### Contacto
 
