@@ -2,7 +2,7 @@
 
 Infraestructura y soporte TI en Tarija, Bolivia, con proyección hacia la ciberseguridad.
 
-Doy mantenimiento técnico a equipos bancarios, ensamblo y reparo computadoras y doy soporte a usuarios. También llevé sistemas a producción para negocios de Tarija: defino lo que necesita el cliente, dirijo agentes de IA durante el desarrollo, valido cada entrega con pruebas y me encargo del despliegue con apoyo de IA.
+Doy mantenimiento técnico a equipos bancarios, ensamblo y reparo computadoras y doy soporte a usuarios. También llevé sistemas a producción para negocios de Tarija: defino lo que necesita el cliente, dirijo agentes de IA en la implementación, valido cada entrega con pruebas y me encargo del despliegue.
 
 ### En producción
 
