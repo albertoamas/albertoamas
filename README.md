@@ -19,7 +19,7 @@ Doy mantenimiento técnico a equipos bancarios, ensamblo y reparo computadoras y
   <img src="https://skillicons.dev/icons?i=windows,linux,docker,cloudflare,githubactions,prometheus,grafana,git&perline=8" alt="Windows, Linux, Docker, Cloudflare, GitHub Actions, Prometheus, Grafana, Git" />
 </p>
 
-También Hetzner, Coolify, Vercel, Render, Neon, Claude Code y Codex.
+También Hetzner, Coolify, Vercel, Render, Railway, Neon, Supabase, Claude Code y Codex.
 
 ### Contacto
 
